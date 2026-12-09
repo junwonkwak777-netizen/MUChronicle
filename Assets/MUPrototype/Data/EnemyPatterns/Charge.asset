@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 746b3f4d0df76c24a9148803d6c9e510, type: 3}
+  m_Name: Charge
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime::MUPrototype.Battle.Runtime.EnemyPatternDefinition
+  patternId: Charge
+  displayName: Charge
+  damage: 180
+  telegraphDuration: 1.2
+  windupDuration: 1.6
+  impactTime: 1.5
+  recoveryDuration: 0.5
+  reactionConfirmDuration: 0.5
+  resultDisplayDuration: 0.8
+  perfectResultDisplayDuration: 1.1
+  canGuard: 0
+  guardWindowStart: -0.7
+  guardWindowEnd: 0.1
+  guardDamageReduction: 60
+  perfectGuardWindowStart: -0.15
+  perfectGuardWindowEnd: 0.05
+  perfectGuardDamageReduction: 80
+  canDodge: 1
+  dodgeWindowStart: -0.3
+  dodgeWindowEnd: 0.1
+  perfectDodgeWindowStart: -0.1
+  perfectDodgeWindowEnd: 0.05
+  canParry: 1
+  parryWindowStart: -0.18
+  parryWindowEnd: 0.08
+  parryBreakDamage: 50
+  perfectParryWindowStart: -0.07
+  perfectParryWindowEnd: 0.04
+  perfectParryBreakDamage: 100
+  perfectParryCounterDamage: 100
+  hitDelay: 0.15
+  hitCount: 1
+  breakDamage: 60
+  debugColor: {r: 1, g: 0.8, b: 0.1, a: 1}

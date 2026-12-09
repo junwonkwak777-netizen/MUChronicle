@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd65116b1f1df39488338e1211ef6c46, type: 3}
+  m_Name: DarkWizardAnimationSet
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime::MUPrototype.Battle.Runtime.BattleAnimationSet
+  baseController: {fileID: 9100000, guid: be735c0d9f2ce6345956334a86c86ffa, type: 2}
+  avatar: {fileID: 0}
+  idleClip: {fileID: 7400000, guid: db789609ec8cd1e4488f277026c78a20, type: 3}
+  skill01Clip: {fileID: 7400000, guid: 2decfbd282a88ec46b0d0c4aa37b96fc, type: 3}
+  skill02Clip: {fileID: 7400000, guid: 96ea431973b871c4995f0ba8c5c1e15c, type: 3}
+  guardClip: {fileID: 0}
+  evadeClip: {fileID: 0}
+  parryClip: {fileID: 0}
+  hitClip: {fileID: 7400000, guid: bf1c78b71e1452f4f8514aaae7093f41, type: 3}
+  deathClip: {fileID: 7400000, guid: 8f9fa9b92f0028845a5ec1fe695b0b77, type: 3}
+  victoryClip: {fileID: 0}
+  skill01ImpactNormalizedTime: 0.45
+  skill02ImpactNormalizedTime: 0.52
+  guardImpactNormalizedTime: 0.5
+  evadeImpactNormalizedTime: 0.5
+  parryImpactNormalizedTime: 0.5
+  useRootMotion: 0
+  defaultCrossFadeDuration: 0.1

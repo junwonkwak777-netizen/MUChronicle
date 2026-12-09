@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa65bb2e16c021343a16651a16073fe9, type: 3}
+  m_Name: Fast
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime::MUPrototype.Battle.Runtime.CombatPacingProfile
+  ProfileName: Fast
+  GlobalPacingMultiplier: 1
+  UITransitionDuration: 0.1
+  MinimumInputLockDuration: 0.075
+  AllowSkip: 1
+  AllowFastForward: 1
+  BattleStartHold: 0.4
+  CurrentActorFocusHold: 0.2
+  BeforeCommandEnableHold: 0.1
+  AfterTurnEndHold: 0.125
+  SkillSelectedHold: 0.125
+  SkillBannerMinimumHold: 0.35
+  BeforeSkillGaugeHold: 0.15
+  SkillGaugeReadyHold: 0.225
+  AfterSkillInputFreeze: 0.15
+  SkillTimingResultHold: 0.375
+  BeforeSkillImpactHold: 0.05
+  AfterSkillImpactHold: 0.25
+  SkillRecoveryHold: 0.125
+  BossTurnFocusHold: 0.25
+  BossTelegraphMinimumHold: 0.55
+  BeforeReactionSelectionHold: 0.125
+  ReactionChoiceConfirmHold: 0.225
+  BeforeReactionGaugeHold: 0.15
+  ReactionGaugeReadyHold: 0.225
+  AfterReactionInputFreeze: 0.15
+  ReactionResultHold: 0.45
+  AfterBossImpactHold: 0.275
+  EnemyRecoveryHold: 0.15
+  WeaknessExposureHold: 0.55
+  BreakResultHold: 0.65
+  ChaosReadyHold: 0.45
+  TeamSkillReadyHold: 0.4
+  BossDefeatedHold: 0.6
+  VictoryPanelDelay: 0.6
+  DefeatPanelDelay: 0.5

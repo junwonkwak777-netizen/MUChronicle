@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5af49d2d10c7e14ba64694e19190e29, type: 3}
+  m_Name: piercing_arrow
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime::MUPrototype.Battle.Runtime.SkillDefinition
+  skillId: piercing_arrow
+  displayName: Piercing Arrow
+  effect: 0
+  amount: 210
+  breakDamage: 70
+  cooldownTurns: 0
+  target: 0
+  actionCost: 1000
+  activeCommandType: 1
+  timingDuration: 0.8
+  impactTime: 0.62
+  postImpactGraceDuration: 0.18
+  successWindowStart: -0.22
+  successWindowEnd: 0.1
+  perfectWindowStart: -0.07
+  perfectWindowEnd: 0.04
+  normalDamageMultiplier: 1
+  successDamageMultiplier: 1.15
+  perfectDamageMultiplier: 1.3
+  normalBreakMultiplier: 1
+  successBreakMultiplier: 1.1
+  perfectBreakMultiplier: 1.25
+  perfectBonusType: 3
+  perfectBonusValue: 0.3
+  instructionText: "\uD654\uC0B4\uC744 \uB193\uB294 \uC21C\uAC04 \uD130\uCE58"
+  timingCueText: "READY  \xB7  TAP  \xB7  NOW"
+  activeCommandIcon: {fileID: 0}

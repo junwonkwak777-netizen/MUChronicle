@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: black_knight
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime:MUPrototype.Battle.Runtime:CharacterDefinition
+  unitId: black_knight
+  displayName: 흑기사
+  team: 0
+  maxHp: 1400
+  attack: 150
+  defense: 120
+  speed: 100
+  turnPriority: 1
+  skills:
+  - {fileID: 11400000, guid: 83576b76b95b3f64781c8d46a21de12c, type: 2}
+  - {fileID: 11400000, guid: 3c5202fddf1ed30419f6f3664d0bef9d, type: 2}

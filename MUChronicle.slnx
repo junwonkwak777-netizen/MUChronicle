@@ -1,0 +1,11 @@
+﻿<Solution>
+  <Project Path="MUPrototype.Battle.Core.csproj" />
+  <Project Path="MUPrototype.Battle.Presentation.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-firstpass.csproj" />
+  <Project Path="MUPrototype.Battle.Core.EditModeTests.csproj" />
+  <Project Path="MUPrototype.Battle.PlayModeTests.csproj" />
+  <Project Path="MUPrototype.Battle.Runtime.csproj" />
+  <Project Path="MUPrototype.Battle.Input.csproj" />
+</Solution>

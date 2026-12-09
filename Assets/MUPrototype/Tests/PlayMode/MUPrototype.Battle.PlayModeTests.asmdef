@@ -1,0 +1,24 @@
+{
+    "name": "MUPrototype.Battle.PlayModeTests",
+    "rootNamespace": "MUPrototype.Tests.PlayMode",
+    "references": [
+        "MUPrototype.Battle.Core",
+        "MUPrototype.Battle.Input",
+        "MUPrototype.Battle.Runtime",
+        "MUPrototype.Battle.Presentation"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

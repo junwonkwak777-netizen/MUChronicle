@@ -1,0 +1,24 @@
+{
+    "name": "MUPrototype.Battle.Core.EditModeTests",
+    "rootNamespace": "MUPrototype.Tests.EditMode",
+    "references": [
+        "MUPrototype.Battle.Core",
+        "MUPrototype.Battle.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

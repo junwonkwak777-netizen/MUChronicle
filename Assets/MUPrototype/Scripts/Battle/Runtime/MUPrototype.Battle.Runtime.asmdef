@@ -1,0 +1,17 @@
+{
+    "name": "MUPrototype.Battle.Runtime",
+    "rootNamespace": "MUPrototype.Battle.Runtime",
+    "references": [
+        "MUPrototype.Battle.Core",
+        "MUPrototype.Battle.Input"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

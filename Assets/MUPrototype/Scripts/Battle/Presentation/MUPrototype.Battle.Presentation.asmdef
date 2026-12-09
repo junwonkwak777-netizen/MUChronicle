@@ -1,0 +1,19 @@
+{
+    "name": "MUPrototype.Battle.Presentation",
+    "rootNamespace": "MUPrototype.Battle.Presentation",
+    "references": [
+        "MUPrototype.Battle.Core",
+        "MUPrototype.Battle.Runtime",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

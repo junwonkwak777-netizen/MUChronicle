@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: ChaosRewards
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime:MUPrototype.Battle.Runtime:ChaosRewardDefinition
+  guardSuccess: 5
+  guardPerfect: 8
+  dodgeSuccess: 10
+  dodgePerfect: 15
+  parrySuccess: 15
+  parryPerfect: 25

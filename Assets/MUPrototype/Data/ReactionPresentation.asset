@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fbda5d59d767ee42afb407526843960, type: 3}
+  m_Name: ReactionPresentation
+  m_EditorClassIdentifier: MUPrototype.Battle.Runtime::MUPrototype.Battle.Runtime.ReactionPresentationDefinition
+  assistLevel: 0
+  showImpactLine: 1
+  showSuccessZone: 1
+  showPerfectZone: 1
+  showTapPrompt: 1
+  releaseNormalizedTime: 0.72
+  successApproachLeadTime: 0.22
+  gaugePulseDuration: 0.16
+  inputMarkerDuration: 1.5
+  resultDisplayDuration: 0.9
+  perfectResultDisplayDuration: 1.1
